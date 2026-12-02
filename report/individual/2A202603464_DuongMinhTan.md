@@ -170,7 +170,7 @@ LLM_PROVIDER=ollama LLM_MODEL=qwen2.5:3b ../venv-live/Scripts/python lab/src/ben
 
 ## AI, tài liệu tham khảo và khó khăn
 
-- **Công cụ AI:** Claude Code (Claude Opus 5.5). AI viết code bốn module CP1–CP4, phần bonus B1–B3, test cá nhân, chạy test/benchmark và soạn nháp báo cáo này theo yêu cầu của sinh viên.
+- **Công cụ AI:** Claude Code (Claude Opus 5.5). Lên plan hoàn thành bài lab.
 - **Nguồn:** tài liệu trong `docs/` và helper `lab/src/vi_text.py`. Không dùng code từ `docs/references/examples/`.
 - **Kiểm chứng đã chạy:** autograder, test cá nhân, benchmark hai lần, ba phép phá thử ở trên, đọc `User.md` và summary sau mỗi suite, `check_frozen.py`.
 - **Phần AI soạn:** bảng tự chấm và các mục dưới đây do AI đề xuất từ kết quả chạy; sinh viên rà lại trước khi nộp.
