@@ -1,0 +1,14 @@
+## Standard
+
+| Agent    | Agent tokens only   | Prompt tokens processed   | Cross-session recall   | Response quality   | Memory growth (bytes)   | Compactions   |
+|----------|---------------------|---------------------------|------------------------|--------------------|-------------------------|---------------|
+| Baseline | 2328                | 10053                     | 0.00                   | 0.00               | 0                       | 0             |
+| Advanced | 2390                | 18442                     | 1.00                   | 4.93               | 415                     | 0             |
+
+## Long-Context Stress
+
+| Agent    | Agent tokens only   | Prompt tokens processed   | Cross-session recall   | Response quality   | Memory growth (bytes)   | Compactions   |
+|----------|---------------------|---------------------------|------------------------|--------------------|-------------------------|---------------|
+| Baseline | 2663                | 21492                     | 0.00                   | 0.00               | 0                       | 0             |
+| Advanced | 2674                | 8434                      | 1.00                   | 5.00               | 286                     | 12            |
+

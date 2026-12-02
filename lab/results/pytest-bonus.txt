@@ -1,0 +1,21 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-8.4.2, pluggy-1.7.0 -- D:\VinUni\K5-L3A-Track3-Day18-DuongMinhTan-2A202603464-MemorySystems4Agent\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: D:\VinUni\K5-L3A-Track3-Day18-DuongMinhTan-2A202603464-MemorySystems4Agent
+configfile: lab\config\pytest.ini
+collecting ... collected 12 items
+
+lab/tests/student/test_bonus.py::test_low_confidence_does_not_overwrite[C\xf3 l\u1ebd m\xecnh s\u1ed1ng \u1edf Vinh.] PASSED [  8%]
+lab/tests/student/test_bonus.py::test_low_confidence_does_not_overwrite[H\xecnh nh\u01b0 gi\u1edd m\xecnh chuy\u1ec3n sang l\xe0m designer.] PASSED [ 16%]
+lab/tests/student/test_bonus.py::test_low_confidence_does_not_overwrite[M\xecnh s\u1ed1ng \u1edf Vinh, nh\u01b0ng kh\xf4ng ch\u1eafc.] PASSED [ 25%]
+lab/tests/student/test_bonus.py::test_high_confidence_is_written PASSED  [ 33%]
+lab/tests/student/test_bonus.py::test_confidence_tiers_and_config_reach_the_profile PASSED [ 41%]
+lab/tests/student/test_bonus.py::test_uncertain_retraction_keeps_fact PASSED [ 50%]
+lab/tests/student/test_bonus.py::test_decay_depends_on_time_and_frequency PASSED [ 58%]
+lab/tests/student/test_bonus.py::test_mention_refreshes_and_survives_restart PASSED [ 66%]
+lab/tests/student/test_bonus.py::test_without_decay_nothing_is_forgotten PASSED [ 75%]
+lab/tests/student/test_bonus.py::test_live_advanced_sends_profile_but_baseline_forgets PASSED [ 83%]
+lab/tests/student/test_bonus.py::test_force_offline_never_builds_the_model PASSED [ 91%]
+lab/tests/student/test_bonus.py::test_failed_call_leaves_no_partial_turn PASSED [100%]
+
+============================= 12 passed in 0.12s ==============================
